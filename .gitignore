@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+*.pkl
+*.h5
+*.joblib
+
+# Node modules
+node_modules/
+package-lock.json
+
+# System/IDE files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Other temporary files
+*.log
+*.zip
+*.rar
